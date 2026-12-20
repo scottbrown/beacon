@@ -12,8 +12,8 @@ github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.18 h1:L2IWjWujCWZViuktoi
 github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.18/go.mod h1:M1YiJY9APHQWNsbfZ5P19+VU1pLgOUQUaMavXhYDauk=
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.18 h1:YdBLIpzOM6iZenOVQTQLnu9MwsK9ljCL1RCiDqcRo3s=
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.18/go.mod h1:VZtUuyLKuy3LQ5NYtFSwMWzMM8SDlH79xqdBfXxAjOQ=
-github.com/aws/aws-sdk-go-v2/service/cloudwatchevents v1.42.0 h1:6r7UzAA3Zl893+hOrH31PE6pMCg7rkQT5alVvJdjnRw=
-github.com/aws/aws-sdk-go-v2/service/cloudwatchevents v1.42.0/go.mod h1:gJQIHp0c6EY1l9hTiDFUUQpVFPHVBc7arO7+t79ShYM=
+github.com/aws/aws-sdk-go-v2/service/cloudwatchevents v1.43.1 h1:8INHPdYsz6KezxHN9G32ha36fYRvusU/8zCd4CxuPAE=
+github.com/aws/aws-sdk-go-v2/service/cloudwatchevents v1.43.1/go.mod h1:bgaqDOxH4sG+xe/tbVKv6KoLBDzu9djyIYkrxzfWGNU=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.30 h1:ZrsFSbUpTiUhlYvHstNF7CGlIuf4Xq0aweGMkX3n5FA=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.30/go.mod h1:ktt5p3cqKhyvojUvP74pJKzVXuuPPbdfyfjgnNJhg74=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.18 h1:hprvEddInvMTNCdcFetnb5zKeP1Tx2AzsdXfteBOReg=
