@@ -7,13 +7,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: checkout the code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
       - name: install go
-        uses: actions/setup-go@v7
+        uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
       - name: install task
-        uses: arduino/setup-task@v3
+        uses: arduino/setup-task@v3.0.0
         with:
           version: '3.x'
       - name: run unit tests
